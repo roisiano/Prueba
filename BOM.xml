@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="dobleM 17/12/2026 20:47" generator-info-url="t.me/EPG_dobleM">
+<tv generator-info-name="dobleM 18/12/2026 08:47" generator-info-url="t.me/EPG_dobleM">
 	<channel id="BOM Cine">
 		<display-name>BOM Cine</display-name>
 		<display-name>BOM Cine.TV</display-name>
@@ -11,259 +11,11 @@
 		<display-name>BOM Cine 1080</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/BOM%20Cine.png" />
 	</channel>
-	<programme start="20261217013200 +0100" stop="20261217030200 +0100" channel="BOM Cine">
-    <title>Yakuza americana</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Suspense,Policíaco[/COLOR]</sub-title>
-    <desc>· Viggo Mortensen (Green Book) interpreta a un agente del FBI encubierto que ha ascendido en las filas de la Yakuza y ahora se ve atrapado en una guerra entre la Yakuza, la mafia y el FBI.</desc>
-    <category>Cine, Acción, Suspense, Policíaco</category>
-	</programme>
-	<programme start="20261217030200 +0100" stop="20261217041500 +0100" channel="BOM Cine">
-    <title>Mafia</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Suspense,Policíaco[/COLOR] | [COLOR cadetblue]2012[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★3.9/10[/COLOR]</sub-title>
-    <desc>· En los años 70, Renzo y su equipo de criminales causan estragos en las calles, dejando cuerpos donde quiera que vayan. El detective Womack no se detendrá ante nada para llevar ante la justicia a estos matones, aunque eso signifique infringir la ley.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Ryan Combs.
-[COLOR teal]· Reparto:[/COLOR] Kenny Champion, Pam Grier, Robert Patrick, Ving Rhames, Sean Derry, Casey Brown, Jack Erdie Erdie, Persia White, Toheeb Akinola, Carl Clemons, Jack Erdie, Barret Hackney.
-[COLOR teal]· Música:[/COLOR] Mateo Laboriel.
-[COLOR teal]· Producción:[/COLOR] Brian Hartman, Phillip Glasser.</desc>
-    <category>Cine, Suspense, Policíaco</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4414928.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>3.9/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217041500 +0100" stop="20261217054500 +0100" channel="BOM Cine">
-    <title>McCanick</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Suspense,Policíaco,Acción[/COLOR] | [COLOR cadetblue]2014[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★4.7/10[/COLOR]</sub-title>
-    <desc>· A Eugene, un detective de narcóticos, le llega un día el caso de Simon Weeks, un criminal que acaba de salir de la cárcel. A pesar de su apariencia inofensiva, el joven guarda un oscuro secreto.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Josh C. Waller.
-[COLOR teal]· Reparto:[/COLOR] David Morse, Cory Monteith, Mike Vogel, Rachel Nichols, Ciarán Hinds, Tracie Thoms, Trevor Morgan, Aaron Yoo.</desc>
-    <category>Cine, Suspense, Policíaco, Acción</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4002803.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-		<star-rating system="ES">
-			<value>4.7/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217054500 +0100" stop="20261217071800 +0100" channel="BOM Cine">
-    <title>Ave María</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]1999[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.0/10[/COLOR]</sub-title>
-    <desc>· María, la inteligente y bella hija mestiza de un duque español, es despojada de sus bienes a causa de los celos y las envidias que la rodean.
-[COLOR teal]· País:[/COLOR] España, México
-[COLOR teal]· Dirección:[/COLOR] Eduardo Rossoff.
-[COLOR teal]· Reparto:[/COLOR] Juan Diego Botto, Ana Torrent, Ana Ofelia Murguía, Teresa López Tarín, Demián Bichir, Damián Alcázar, Fernando Torre Laphame, Gabriela Canudas, Carlos Arau Arau, Tere Tarin, Juan Botto.
-[COLOR teal]· Música:[/COLOR] Carles Cases.</desc>
-    <category>Cine, Drama</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5053033.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>7.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217071800 +0100" stop="20261217073000 +0100" channel="BOM Cine">
-    <title>Valencians 100%</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Actualidad[/COLOR] | [COLOR cadetblue]2023[/COLOR] | [COLOR lime]TP[/COLOR]</sub-title>
-    <desc>· Un espacio de entrevistas para conocer las historias de vida de valencianos que han convertido su trabajo en un ejemplo.
-[COLOR teal]· País:[/COLOR] España</desc>
-    <category>Programa, Actualidad</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5682309.jpg" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261217073000 +0100" stop="20261217083600 +0100" channel="BOM Cine">
-    <title>Locos del aire</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia,Familiar[/COLOR] | [COLOR cadetblue]1939[/COLOR] | [COLOR yellow]⑬[/COLOR] | [COLOR gold]★6.7/10[/COLOR]</sub-title>
-    <desc>· 1939. Ollie se enamora de la hija del posadero en París. El único problema es que ella está muy enamorada de su marido. Para olvidarla, se une a la Legión Extranjera con Stan. Mala idea.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] A. Edward Sutherland.
-[COLOR teal]· Reparto:[/COLOR] Stan Laurel, Oliver Hardy, Jean Parker, Reginald Gardiner, Charles Middleton, Jean Del Val, James Finlayson.
-[COLOR teal]· Música:[/COLOR] John Leipold, Leo Shuken.
-[COLOR teal]· Producción:[/COLOR] Boris Morros, Ralph Spence, Charley Rogers, Fred Schiller.</desc>
-    <category>Cine, Comedia, Familiar</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4083006.jpg" />
-		<rating system="ES">
-			<value>13</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.7/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217083600 +0100" stop="20261217103700 +0100" channel="BOM Cine">
-    <title>La modista</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Romance[/COLOR] | [COLOR cadetblue]2015[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.0/10[/COLOR]</sub-title>
-    <desc>· Una exitosa modista regresa a su pueblo natal, de donde se marchó herida y ofendida tiempo atrás.
-[COLOR teal]· País:[/COLOR] Australia, Reino Unido
-[COLOR teal]· Dirección:[/COLOR] Jocelyn Moorhouse.
-[COLOR teal]· Reparto:[/COLOR] Sarah Snook, Judy Davis, Kerry Fox, Caroline Goodall, Liam Hemsworth, Hugo Weaving, Kate Winslet, Sacha Horler, Shane Bourne, Rebecca Gibney, Julia Blake, Hayley Magnus.</desc>
-    <category>Cine, Drama, Romance</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4059150.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>7.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217103700 +0100" stop="20261217120400 +0100" channel="BOM Cine">
-    <title>Lecciones peligrosas</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Suspense[/COLOR] | [COLOR cadetblue]2015[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★4.4/10[/COLOR]</sub-title>
-    <desc>· Una profesora de instituto debe recurrir a su ingenio y su fuerza para salvar a su familia de un acosador obsesivo, que además resulta ser uno de sus alumnos.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Damián Romay, Jacobo Rispa.
-[COLOR teal]· Reparto:[/COLOR] Louise Lombard, Alex Esola, Richard Haylor, William Haze, Tamara Jones, Jo Marie Payton, Ella Wahlestedt, Carole Wood.</desc>
-    <category>Cine, Drama, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5929006.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>4.4/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217120400 +0100" stop="20261217134700 +0100" channel="BOM Cine">
-    <title>Sombras en el bosque</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Terror[/COLOR] | [COLOR cadetblue]2008[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
-    <desc>· Una estudiante universitaria intenta superar una infancia traumática participando en un experimento de aislamiento; estando sola en un lugar del bosque aislado, empieza a experimentar hechos preocupantes que le obligan a enfrentarse a su pasado.
-[COLOR teal]· País:[/COLOR] Canadá
-[COLOR teal]· Dirección:[/COLOR] Jim Donovan.
-[COLOR teal]· Reparto:[/COLOR] Clea Duvall, Elizabeth Whitmere, James A. Woods.</desc>
-    <category>Cine, Drama, Terror</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5735337.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-	</programme>
-	<programme start="20261217134700 +0100" stop="20261217155600 +0100" channel="BOM Cine">
-    <title>El último vaquero</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Western,Drama[/COLOR] | [COLOR cadetblue]2003[/COLOR] | [COLOR magenta]⑦[/COLOR] | [COLOR gold]★7.1/10[/COLOR]</sub-title>
-    <desc>· Monte Walsh es un ranchero que debe luchar por el reconocimiento que ha perdido desde que su pequeña ciudad ha sido abandonada por sus habitantes. Su generosidad y atención por los demás hará que Monte Walsh recupere lo que siempre ha querido.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Simon Wincer.
-[COLOR teal]· Reparto:[/COLOR] Tom Selleck, Isabella Rossellini, Keith Carradine, George Eads, Robert Carradine, Barry Corbin, James Gammon, Wallace Shawn, Rex Linn, William Sanderson, Rick Ravanello, John Michael Higgins, Marshall R. Teague, Joanna Miles, Ken Pogue, Zack Ward, Lori Hallier, William Devane, Eric Keenleyside.
-[COLOR teal]· Música:[/COLOR] Eric Colvin.
-[COLOR teal]· Producción:[/COLOR] Steven J. Brandman, Jack Schaefer.</desc>
-    <category>Cine, Western, Drama</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5209801.jpg" />
-		<rating system="ES">
-			<value>7</value>
-		</rating>
-		<star-rating system="ES">
-			<value>7.1/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217155600 +0100" stop="20261217182100 +0100" channel="BOM Cine">
-    <title>El gran McLintock</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Western,Comedia[/COLOR] | [COLOR cadetblue]1963[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.1/10[/COLOR]</sub-title>
-    <desc>· Magnate de ganado, banquero y ciudadano modelo; George McLintock tiene el mundo en sus manos; lo único que le falta es su mujer.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Andrew V. McLaglen, Andrew McLaglen.
-[COLOR teal]· Reparto:[/COLOR] Yvonne De Carlo, Maureen O'Hara, Stefanie Powers, Jerry Van Dyke, John Wayne, Chill Wills, Bruce Cabot, Strother Martin, Jack Kruschen, Perry López, Patrick Wayne, Gordon Jones, Hank Worden, Edgar Buchanan, Robert Lowery.
-[COLOR teal]· Música:[/COLOR] Frank De Vol.
-[COLOR teal]· Producción:[/COLOR] Michael Wayne.</desc>
-    <category>Cine, Western, Comedia</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5977221.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>7.1/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217182100 +0100" stop="20261217202800 +0100" channel="BOM Cine">
-    <title>El Patrullero 777</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia,Acción,Policíaco[/COLOR] | [COLOR cadetblue]1978[/COLOR] | [COLOR lime]TP[/COLOR] | [COLOR gold]★6.5/10[/COLOR]</sub-title>
-    <desc>· Diógenes vive siendo reprendido constantemente por su jefe, ya que acostumbra a resolver con métodos muy peculiares y poco ortodoxos todos los casos que se le asignan como vigilante de la ciudad de México.
-[COLOR teal]· País:[/COLOR] Ecuador, México
-[COLOR teal]· Dirección:[/COLOR] Miguel M. Delgado.
-[COLOR teal]· Reparto:[/COLOR] Fernando Luján, Wolf Ruvinskis, Laura Zapata, Ana Bertha Lepe, Amparito Arozemena, Rosángela Balbó, Norma Herrera, Ramón Menéndez, Pompín Iglesias, Alejandro Ciangherotti, Ofelia Guilmáin, Carlos Riquelme, Cantinflas, Valeria Pani, Julio Alejandro Lobato.
-[COLOR teal]· Música:[/COLOR] Gustavo César Carrión.
-[COLOR teal]· Producción:[/COLOR] Jacques Gelman.</desc>
-    <category>Cine, Comedia, Acción, Policíaco</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5245291.jpg" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.5/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217202800 +0100" stop="20261217220600 +0100" channel="BOM Cine">
-    <title>El galope salvaje</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Western,Suspense[/COLOR] | [COLOR cadetblue]2017[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★5.9/10[/COLOR]</sub-title>
-    <desc>· Mientras cuida una manada de caballos salvajes, una viuda lucha contra viento y marea por proteger un programa de reinserción para presos que lleva a cabo en su rancho.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Alex Ranarivelo.
-[COLOR teal]· Reparto:[/COLOR] Christina Moore, Sharon Stone, Jason Lewis, Tommy Flanagan, Dorian Brown Pham, Michael Wiseman, Tom Williamson, John Ducey.</desc>
-    <category>Cine, Drama, Western, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5107565.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.9/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217220600 +0100" stop="20261217234700 +0100" channel="BOM Cine">
-    <title>Ataque terrorista</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Suspense,Drama[/COLOR] | [COLOR cadetblue]2009[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★5.5/10[/COLOR]</sub-title>
-    <desc>· Joe es un ex marine de Estados Unidos que dejó el cuerpo para formar un grupo de rock. En un concierto en Rusia, terroristas secuestran al presidente.
-[COLOR teal]· País:[/COLOR] Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Dolph Lundgren.
-[COLOR teal]· Reparto:[/COLOR] Dolph Lundgren, Hristo Shopov, Clement von Franckenstein, Dave Legeno, Melissa Molinaro, Melissa Smith, Katarzyna Wolejnio, Zahary Baharov, Ivaylo Geraskov, Shelly Varod, James Chalke, Raicho Vasilev, Naum Shopov, Robin Dobson, Slavi Slavov, Ida Lundgren, David Legeno, Zahari Baharov.
-[COLOR teal]· Música:[/COLOR] Adam Nordén.
-[COLOR teal]· Producción:[/COLOR] Les Weldon, Danny Lerner.</desc>
-    <category>Cine, Acción, Suspense, Drama</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4002543.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.5/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261217234700 +0100" stop="20261218011100 +0100" channel="BOM Cine">
-    <title>La batalla de los malditos</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Aventuras,Suspense[/COLOR] | [COLOR cadetblue]2013[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★4.5/10[/COLOR]</sub-title>
-    <desc>· Después de un brote zombie en Asia, el mercenario Mayor Max Gatling es contratado por un rico industrial responsable de la pandemia para rescatar a su hija Jude con su equipo de una ciudad, sin embargo, el equipo de Max es asesinado.
-[COLOR teal]· País:[/COLOR] Singapur, Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Christopher Hatton.
-[COLOR teal]· Reparto:[/COLOR] Matt Doran, Melanie Zanett, Melanie Zanetti, Dolph Lundgren, Jen Sung, David Field, Lydia Look, Jen Kuo Sung, Oda Maria, Jeff Pruitt, Esteban Cueto, Broadus Mattison Mattison.
-[COLOR teal]· Producción:[/COLOR] Christopher Hatton.</desc>
-    <category>Cine, Acción, Aventuras, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4109752.jpg" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-		<star-rating system="ES">
-			<value>4.5/10</value>
-		</star-rating>
-	</programme>
 	<programme start="20261218011100 +0100" stop="20261218023800 +0100" channel="BOM Cine">
     <title>El protector</title>
-    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Suspense[/COLOR] | [COLOR cadetblue]2004[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★4.8/10[/COLOR]</sub-title>
-    <desc>· Una alta responsable del gobierno de Washington viaja a Rumanía para ofrecer un trato a un importante líder del terrorismo mundial. Cuando llega al lugar, resulta que todo es una trampa.
-[COLOR teal]· País:[/COLOR] Alemania, Reino Unido, Estados Unidos
-[COLOR teal]· Dirección:[/COLOR] Dolph Lundgren.
-[COLOR teal]· Reparto:[/COLOR] Dolph Lundgren, Jerry Springer, Shakara Ledard, Thomas Lockyer, Caroline Lee Johnson, Gerald Kyd, Leigh Zimmerman, James Chalke, Ovidiu Niculescu, Howard Antony, Ian Porter, Radu Florescu.
-[COLOR teal]· Música:[/COLOR] Adam Nordén.
-[COLOR teal]· Producción:[/COLOR] Philippe Martinez, Douglas W. Miller, Claudine Strasser.</desc>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Suspense[/COLOR]</sub-title>
+    <desc>· Una alta responsable del gobierno de Washington viaja a Rumanía para ofrecer un trato a un importante líder del terrorismo mundial. Cuando llega al lugar, resulta que todo es una trampa.</desc>
     <category>Cine, Acción, Suspense</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4109445.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-		<star-rating system="ES">
-			<value>4.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261218023800 +0100" stop="20261218040300 +0100" channel="BOM Cine">
     <title>El captor</title>
@@ -382,7 +134,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261218110600 +0100" stop="20261218124400 +0100" channel="BOM Cine">
+	<programme start="20261218110600 +0100" stop="20261218124300 +0100" channel="BOM Cine">
     <title>Ataque Fuerza Z</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Acción[/COLOR] | [COLOR cadetblue]1981[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★5.4/10[/COLOR]</sub-title>
     <desc>· En enero de 1945, una unidad secreta del Ejército australiano -la Fuerza Especial Z, formada por soldados de varios países- intenta localizar un avión estrellado en una isla del Pacífico, intentando rescatar a posibles supervivientes.
@@ -400,7 +152,7 @@
 			<value>5.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218124400 +0100" stop="20261218144900 +0100" channel="BOM Cine">
+	<programme start="20261218124300 +0100" stop="20261218144700 +0100" channel="BOM Cine">
     <title>El último superviviente</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Otros[/COLOR] | [COLOR cadetblue]1962[/COLOR] | [COLOR yellow]⑫[/COLOR] | [COLOR gold]★6.6/10[/COLOR]</sub-title>
     <desc>· DESCRIPTORES: Violencia, Miedo o angustia, Drogas y sustancias tóxicas, Lenguaje.
@@ -416,7 +168,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218144900 +0100" stop="20261218170000 +0100" channel="BOM Cine">
+	<programme start="20261218144700 +0100" stop="20261218165800 +0100" channel="BOM Cine">
     <title>Los chicos de la compañía C</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Drama[/COLOR] | [COLOR cadetblue]1978[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★6.9/10[/COLOR]</sub-title>
     <desc>· Año 1967, cinco jóvenes están siendo entrenados como marines para la guerra de Vietnam en 1968, que se convierte en un infierno para ellos.
@@ -434,7 +186,7 @@
 			<value>6.9/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218170000 +0100" stop="20261218185900 +0100" channel="BOM Cine">
+	<programme start="20261218165800 +0100" stop="20261218185700 +0100" channel="BOM Cine">
     <title>El último regalo</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]2006[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.3/10[/COLOR]</sub-title>
     <desc>· Jason es un joven adinerado, sin necesidad de trabajar y que vive la vida con los mayores lujos. Su abuelo fallece y, a través del testamento, le propone una serie de pruebas para disfrutar de su parte de la herencia.
@@ -452,7 +204,7 @@
 			<value>7.3/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261218185900 +0100" stop="20261218203400 +0100" channel="BOM Cine">
+	<programme start="20261218185700 +0100" stop="20261218203200 +0100" channel="BOM Cine">
     <title>Antes de la destrucción</title>
     <sub-title>[COLOR MediumSlateBlue]Series,Acción,Ciencia Ficción[/COLOR] | [COLOR cadetblue]2013[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
     <desc>· Dos científicos están a punto de lograr un hito histórico relacionado con su investigación para obtener una fuente de energía ilimitada, pero terroristas, que usan la energía de un agujero negro para destruir la Tierra roban su experimento.
@@ -465,7 +217,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261218203400 +0100" stop="20261218220600 +0100" channel="BOM Cine">
+	<programme start="20261218203200 +0100" stop="20261218220400 +0100" channel="BOM Cine">
     <title>Antes de la destrucción</title>
     <sub-title>[COLOR MediumSlateBlue]Series,Acción,Ciencia Ficción[/COLOR] | [COLOR cadetblue]2013[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
     <desc>· Dos científicos están a punto de lograr un hito histórico relacionado con su investigación para obtener una fuente de energía ilimitada, pero terroristas, que usan la energía de un agujero negro para destruir la Tierra roban su experimento.
@@ -478,7 +230,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261218220600 +0100" stop="20261219000200 +0100" channel="BOM Cine">
+	<programme start="20261218220400 +0100" stop="20261219000000 +0100" channel="BOM Cine">
     <title>Brigada 49</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Drama,Suspense[/COLOR] | [COLOR cadetblue]2004[/COLOR] | [COLOR magenta]⑦[/COLOR]</sub-title>
     <desc>· Joaquin Phoenix y John Travolta estelarizan este drama en el que un joven bombero queda atrapado en un peligroso incendio. Mientras sus compañeros luchan por rescatarlo de las llamas, él recapitula sus días desde que llegó al cuartel.
@@ -493,7 +245,7 @@
 			<value>7</value>
 		</rating>
 	</programme>
-	<programme start="20261219000200 +0100" stop="20261219013100 +0100" channel="BOM Cine">
+	<programme start="20261219000000 +0100" stop="20261219012800 +0100" channel="BOM Cine">
     <title>Lealtad rota</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Negro[/COLOR] | [COLOR cadetblue]2023[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
     <desc>· Cuando el jefe de una famosa familia criminal es asesinado, su hijo Grant está empeñado en vengarse y la única persona que puede evitar que destroce la ciudad y se destruya a sí mismo en el proceso es su mejor amigo y agente federal, Ray Rose.
@@ -506,7 +258,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261219013100 +0100" stop="20261219025800 +0100" channel="BOM Cine">
+	<programme start="20261219012800 +0100" stop="20261219025600 +0100" channel="BOM Cine">
     <title>Animal</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Comedia,Ciencia Ficción[/COLOR] | [COLOR cadetblue]2001[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★4.9/10[/COLOR]</sub-title>
     <desc>· Marvin quiere ser policía, pero él no tiene lo que debe tener. Su suerte cambia cuando es herido críticamente en un accidente automovilístico y un científico loco usa secretamente órganos animales para reconstruirlo.
@@ -524,7 +276,7 @@
 			<value>4.9/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219025800 +0100" stop="20261219042600 +0100" channel="BOM Cine">
+	<programme start="20261219025600 +0100" stop="20261219042300 +0100" channel="BOM Cine">
     <title>Fuerza bruta</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Suspense,Policíaco[/COLOR] | [COLOR cadetblue]1947[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★7.5/10[/COLOR]</sub-title>
     <desc>· Ma Seok-do se dirige a un país extranjero para extraditar a un sospechoso. Sin embargo, descubre casos de asesinato adicionales y se entera de un asesino que había cometido crímenes contra turistas durante muchos años.
@@ -542,7 +294,7 @@
 			<value>7.5/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219042600 +0100" stop="20261219061000 +0100" channel="BOM Cine">
+	<programme start="20261219042300 +0100" stop="20261219060000 +0100" channel="BOM Cine">
     <title>Dalí</title>
     <sub-title>[COLOR MediumSlateBlue]Cine,Biográfico[/COLOR] | [COLOR cadetblue]1991[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★5.9/10[/COLOR]</sub-title>
     <desc>· Todavía desconocido en America, Dalí cuenta a un joven reportero la extraordinaria historia de su vida.
@@ -559,151 +311,519 @@
 			<value>5.9/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261219061000 +0100" stop="20261219070000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+	<programme start="20261219060000 +0100" stop="20261219060200 +0100" channel="BOM Cine">
+    <title>Dalí</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Biográfico[/COLOR] | [COLOR cadetblue]1991[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★5.9/10[/COLOR]</sub-title>
+    <desc>· Todavía desconocido en America, Dalí cuenta a un joven reportero la extraordinaria historia de su vida.
+[COLOR teal]· País:[/COLOR] Bulgaria, España
+[COLOR teal]· Dirección:[/COLOR] Antoni Ribas.
+[COLOR teal]· Reparto:[/COLOR] Lorenzo Quinn, Sarah Douglas, Valentín Fernández-Tubau, Michael Catlin, Rosa Novell, Francisco Guijar, Katherine Wallach, Dimiter Guerasimof, Ognyan Uzunov.
+[COLOR teal]· Música:[/COLOR] Antonio Sechi.</desc>
+    <category>Cine, Biográfico</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4009068.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.9/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219060200 +0100" stop="20261219062800 +0100" channel="BOM Cine">
+    <title>Descubriendo nuestros rincones [COLOR tomato]T1 E21[/COLOR]</title>
+    <sub-title>[COLOR MediumSlateBlue]Documental,Viajes y aventuras[/COLOR] | [COLOR cadetblue]2020[/COLOR] | [COLOR lime]TP[/COLOR]</sub-title>
+    <desc>· Reportajes dedicados a recorrer y explorar distintos rincones turísticos, y el encanto de pueblos maravillosos.
 [COLOR teal]· País:[/COLOR] España
 [COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+    <category>Documental, Viajes y aventuras</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5293153.jpg" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261219062800 +0100" stop="20261219064900 +0100" channel="BOM Cine">
+    <title>Valencians 100%</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Actualidad[/COLOR] | [COLOR cadetblue]2023[/COLOR] | [COLOR lime]TP[/COLOR]</sub-title>
+    <desc>· Un espacio de entrevistas para conocer las historias de vida de valencianos que han convertido su trabajo en un ejemplo.
+[COLOR teal]· País:[/COLOR] España</desc>
+    <category>Programa, Actualidad</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5682309.jpg" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261219064900 +0100" stop="20261219091100 +0100" channel="BOM Cine">
+    <title>Acantilado rojo</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Aventuras,Drama[/COLOR] | [COLOR cadetblue]2008[/COLOR] | [COLOR yellow]⑫[/COLOR] | [COLOR gold]★7.3/10[/COLOR]</sub-title>
+    <desc>· El primer capítulo de una historia de dos partes centrada en una batalla en el período de los Tres Reinos de China (220-280 d.C.).
+[COLOR teal]· País:[/COLOR] China, Hong Kong, Japón
+[COLOR teal]· Dirección:[/COLOR] John Woo.
+[COLOR teal]· Reparto:[/COLOR] Zhang Fengyi, Hu Jun, Wei Zhao, Takeshi Kaneshiro, Chen Chang, Tony Leung Chiu Wai, Fengyi Zhang, Tony Chiu-Wai Leung, Chang Chen, Zhao Wei Wei, Shidou Nakamura, Lin Chi-Ling, You Yong Yong, Tong Dawei, Shido Nakamura, Nakamura Shidō II, Tong Jiang, Jun Hu.
+[COLOR teal]· Música:[/COLOR] Tarô Iwashiro.
+[COLOR teal]· Producción:[/COLOR] Terence Chang, Sanping Han, John Woo, Cheng Kuo.</desc>
+    <category>Cine, Acción, Aventuras, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4074977.jpg" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.3/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219091100 +0100" stop="20261219112700 +0100" channel="BOM Cine">
+    <title>Hansan</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Drama[/COLOR] | [COLOR cadetblue]2022[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★6.6/10[/COLOR]</sub-title>
+    <desc>· Basada en la decisiva batalla de la Isla Hansan. En 1592, el almirante Yi Sun-sin y su flota se enfrentan al poderío de la armada japonesa invasora y sus formidables buques de guerra.
+[COLOR teal]· País:[/COLOR] Corea del Sur, PRK
+[COLOR teal]· Dirección:[/COLOR] Han-min Kim.
+[COLOR teal]· Reparto:[/COLOR] Hae-il Park, Yo-han Byun, Sung-Ki Ahn, Son Hyun-joo, Kim Sung-kyun, Park Hae-Il, BYUN Yo-han, Jo Jae-yoon, Taecyeon, Kim Seong-gyoon, Park Ji-hwan Ji-hwan, Kim Hyang-gi, Ahn Sung-ki, Son Hyeon-ju, Kim Young-woong, Myoung Gong, Hyeon-Jik Han, Sang-Kyung Han.</desc>
+    <category>Cine, Acción, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4664598.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219112700 +0100" stop="20261219130400 +0100" channel="BOM Cine">
+    <title>El valor del honor</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]1990[/COLOR] | [COLOR lime]TP[/COLOR] | [COLOR gold]★6.5/10[/COLOR]</sub-title>
+    <desc>· Bean es un díscolo soldado de una base armada estadounidense en Alemania. Como castigo por estar borracho y por su comportamiento rebelde es enviado a una prisión formada íntegramente por reos negros.
+[COLOR teal]· País:[/COLOR] Canadá, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Martin Sheen.
+[COLOR teal]· Reparto:[/COLOR] Charlie Sheen, Martin Sheen, Laurence Fishburne, Matt Clark, David Glyn-Jones, David Michael O'Neill, Jay Brazeau, Tom McBeath, Jenn Griffin, Tony Pantages, Deryl Hayes, Roark Critchlow, James Marshall, F. Murray Abraham, Michael Beach, Ramon Estevez.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4009080.jpg" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.5/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219130400 +0100" stop="20261219144600 +0100" channel="BOM Cine">
+    <title>Camino hacia la Libertad</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Familiar[/COLOR] | [COLOR cadetblue]2020[/COLOR] | [COLOR yellow]⑬[/COLOR] | [COLOR gold]★5.6/10[/COLOR]</sub-title>
+    <desc>· DESCRIPTORES: Violencia, Sexo, Lenguaje.
+[COLOR teal]· País:[/COLOR] Hungría, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Lynn Roth.
+[COLOR teal]· Reparto:[/COLOR] Ayelet Zurer, Levente Molnár, Lois Robbins, Rebeka Rea, August Maturo, Hans Peterson, Peter Linka, Bernadett Jobbágy, Viktor Dénes, Balázs Veres, Jacqueline Moellendorf, Ken Duken, Ádám Porogi, Peter Schueller, Viktória Stefanovszky, Miklós Kapácsy.</desc>
+    <category>Cine, Drama, Familiar</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4017278.jpg" />
+		<rating system="ES">
+			<value>13</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219144600 +0100" stop="20261219161800 +0100" channel="BOM Cine">
+    <title>Manto negro</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]1991[/COLOR] | [COLOR yellow]⑫[/COLOR]</sub-title>
+    <desc>· Un misionero jesuíta intenta llevar el Catolicismo al Nuevo Mundo, tratando de convertir a una tribu de indios canadienses.
+[COLOR teal]· País:[/COLOR] Australia, Canadá, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Bruce Beresford.
+[COLOR teal]· Reparto:[/COLOR] Aden Young, Sandrine Holt, August Schellenberg, Billy Two Rivers, Lothaire Bluteau.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6026740.jpg" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+	</programme>
+	<programme start="20261219161800 +0100" stop="20261219181900 +0100" channel="BOM Cine">
+    <title>La muerte de un presidente</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Western,Drama[/COLOR] | [COLOR cadetblue]1969[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★6.3/10[/COLOR]</sub-title>
+    <desc>· En 1881 el presidente de los EEUU es asesinado y dos inocentes son arrestados e inculpados. Uno de ellos muere antes del juicio y el otro consigue escaparse. Desde entonces comienza a buscar a los verdaderos culpables de la muerte del presidente.
+[COLOR teal]· País:[/COLOR] España, Italia
+[COLOR teal]· Dirección:[/COLOR] Tonino Valerii, Tonino Valeri.
+[COLOR teal]· Reparto:[/COLOR] Giuliano Gemma, Fernando Rey, Van Johnson, Manuel Zarzo, Frank Braña, Benito Stefanelli, Antonio Casas, María Cuadra, Julio Peña, Ángel del Pozo, José Suárez, Massimo Carocci, Ray Saunders, María Luisa Sala, Warren Vanders, Michael Harvey, Rai Sanders.
+[COLOR teal]· Música:[/COLOR] Luis Enríquez Bacalov.</desc>
+    <category>Cine, Western, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4101936.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.3/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219181900 +0100" stop="20261219194400 +0100" channel="BOM Cine">
+    <title>Rebeldes en Canadá</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción[/COLOR] | [COLOR cadetblue]1965[/COLOR] | [COLOR yellow]⑫[/COLOR] | [COLOR gold]★4.6/10[/COLOR]</sub-title>
+    <desc>· Victor, un joven trampero, se ve mezclado en la revuelta contra James Sullivan, director de la Compañía de la Bahía de Hudson en Canadá.
+[COLOR teal]· País:[/COLOR] España, Italia
+[COLOR teal]· Dirección:[/COLOR] Amando De Ossorio.
+[COLOR teal]· Reparto:[/COLOR] George Martin, Diana Lorys, Luis Marín, Santiago Rivero, Giulia Rubini, Pamela Tudor, Jorge Martín, Rafael Hernández, Franco Fantasia.
+[COLOR teal]· Música:[/COLOR] Carlo Savina.
+[COLOR teal]· Producción:[/COLOR] J. A. López Brea.</desc>
+    <category>Cine, Acción</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4267068.jpg" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>4.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219194400 +0100" stop="20261219220100 +0100" channel="BOM Cine">
+    <title>En el nombre del padre</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Biográfico[/COLOR] | [COLOR cadetblue]1993[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★8.1/10[/COLOR]</sub-title>
+    <desc>· Un ladrón de Irlanda, sus 4 amigos y su padre son encarcelados tras ser acusados de estar implicados en un ataque terrorista del IRA en un pub de Londres, donde hubo varios muertos, y un abogado pasa 15 años tratando de demostrar su inocencia.
+[COLOR teal]· País:[/COLOR] Reino Unido, Irlanda, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Jim Sheridan.
+[COLOR teal]· Reparto:[/COLOR] Pete Postlethwaite, Mark Sheppard, Emma Thompson, Daniel Day-Lewis, John Lynch, Anthony Brophy, Frankie McCafferty, Stuart Wolfenden, Beatie Edney, Don Baker, Philip king, Alison Crosbie, Nye Heron.
+[COLOR teal]· Música:[/COLOR] Trevor Jones, Gavin Friday.
+[COLOR teal]· Producción:[/COLOR] Jim Sheridan, Terry George.</desc>
+    <category>Cine, Drama, Biográfico</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5151892.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>8.1/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261219220100 +0100" stop="20261220002100 +0100" channel="BOM Cine">
+    <title>Black Hawk derribado</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Drama[/COLOR] | [COLOR cadetblue]2001[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.7/10[/COLOR]</sub-title>
+    <desc>· Una unidad de elite del ejército de Estados Unidos es enviada a Mogadiscio pero lo que parecía ser una misión fácil se convierte en una pesadilla.
+[COLOR teal]· País:[/COLOR] Reino Unido, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Ridley Scott.
+[COLOR teal]· Reparto:[/COLOR] Eric Bana, Tom Sizemore, Josh Hartnett, Ewan McGregor, Sam Shepard, Jason Isaacs, William Fichtner, Ron Eldard, Jeremy Piven, Orlando Bloom, Kim Coates, Danny Hoch, Hugh Dancy, Charlie Hofheimer, Tom Hardy, Brian Van Holt, Ioan Gruffudd, Ewen Bremner, Carmine Giovinazzo, Richard Tyson, Tom Guiry, Gabriel Casseus, Brendan Sexton III.
+[COLOR teal]· Música:[/COLOR] Hans Zimmer.
+[COLOR teal]· Producción:[/COLOR] Ridley Scott, Jerry Bruckheimer, Mark Bowden Bowden.</desc>
+    <category>Cine, Acción, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4060261.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.7/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220002100 +0100" stop="20261220014600 +0100" channel="BOM Cine">
+    <title>Lobos de guerra</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Suspense,Aventuras[/COLOR] | [COLOR cadetblue]2022[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★4.1/10[/COLOR]</sub-title>
+    <desc>· Esta película basada en hechos reales se centra en dos oficiales británicos que lideran un equipo de hábiles comandos aliados en una misión en Baviera, cerca del final de la Segunda Guerra Mundial, para rescatar a un estadounidense rehén de los nazis.
+[COLOR teal]· País:[/COLOR] Reino Unido, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Giles Alderson.
+[COLOR teal]· Reparto:[/COLOR] Rupert Graves, Sam Gittins, Ed Westwick Westwick, Matt Willis, Anastasia Martin, Éva Magyar Magyar, Jackson Bews, Jack Parr, Ed Westwick, Tom Taplin, Griffin Stevens, Violet Bulmer, Jennifer Martin, Dan Richardson, Chris Rogers, Kevin Smith, Ryan Adams, Ben Mansfield, David Jackson, Leonardo Martín.
+[COLOR teal]· Producción:[/COLOR] Ben Mole, Toby Kearton.</desc>
+    <category>Cine, Acción, Suspense, Aventuras</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5153779.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>4.1/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220014600 +0100" stop="20261220032100 +0100" channel="BOM Cine">
+    <title>5 es el número perfecto</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama,Negro[/COLOR] | [COLOR cadetblue]2019[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★5.9/10[/COLOR]</sub-title>
+    <desc>· Nápoles, década de 1970. Peppino, un asesino a sueldo retirado, descubre que su hijo ha sido asesinado. Comenzará la represalia.
+[COLOR teal]· País:[/COLOR] Bélgica, Francia, Italia
+[COLOR teal]· Dirección:[/COLOR] Igor Tuveri.
+[COLOR teal]· Reparto:[/COLOR] Toni Servillo, Valeria Golino, Carlo Buccirosso, Iaia Forte, Giovanni Ludeno, Lorenzo Lancellotti, Marcello Romolo, Emanuele Valenti Valenti, Nello Mascia, Vincenzo Nemolato, Mimmo Borrelli, Valentina Curatoli, Emanuele Nocerino, Aldo Marinucci, Giampiero Schiano, Angelo Curti, Edoardo Sorgente Sorgente.</desc>
+    <category>Cine, Drama, Negro</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4050112.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.9/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220032100 +0100" stop="20261220045900 +0100" channel="BOM Cine">
+    <title>9 semanas y media II (Amor en París)</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]1997[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Hace 10 años John, vivió un viaje de 9 semanas y media llevando el deseo al límite. Ahora, sigue prisionero de su pasado, y John intenta buscar a Elizabeth, su ex novia y compañera cómplice. No hay mujer que consiga hacerle olvidar.
+[COLOR teal]· País:[/COLOR] Francia, Reino Unido, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Anne Goursaud.
+[COLOR teal]· Reparto:[/COLOR] Mickey Rourke, Dougray Scott, Steven Berkoff, Agathe de La Fontaine, Angie Everhart, Werner Schreyer, Andrea Eckert.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4012800.jpg" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
 	</programme>
-	<programme start="20261219070000 +0100" stop="20261219110000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+	<programme start="20261220045900 +0100" stop="20261220060000 +0100" channel="BOM Cine">
+    <title>Torremolinos 73</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia[/COLOR] | [COLOR cadetblue]2003[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★6.5/10[/COLOR]</sub-title>
+    <desc>· En 1973, un vendedor de enciclopedias y su esposa colaboran en una cinta porno dirigida por un danés.
+[COLOR teal]· País:[/COLOR] Dinamarca, España
+[COLOR teal]· Dirección:[/COLOR] Pablo Berger.
+[COLOR teal]· Reparto:[/COLOR] Javier Cámara, Candela Peña, Juan Diego, Malena Alterio, Fernando Tejero, Mads Mikkelsen, Mariví Bilbao, Nuria González, Ramón Barea, Bjarne Henriksen, Mari-Anne Jespersen, Tom Jacobson, Germán Montañer, Jaime Blanch, Máximo Valverde.
+[COLOR teal]· Música:[/COLOR] Nacho Mastretta.
+[COLOR teal]· Producción:[/COLOR] Tomás Cimadevilla.</desc>
+    <category>Cine, Comedia</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4008900.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.5/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220060000 +0100" stop="20261220062400 +0100" channel="BOM Cine">
+    <title>Torremolinos 73</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia[/COLOR] | [COLOR cadetblue]2003[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★6.5/10[/COLOR]</sub-title>
+    <desc>· En 1973, un vendedor de enciclopedias y su esposa colaboran en una cinta porno dirigida por un danés.
+[COLOR teal]· País:[/COLOR] Dinamarca, España
+[COLOR teal]· Dirección:[/COLOR] Pablo Berger.
+[COLOR teal]· Reparto:[/COLOR] Javier Cámara, Candela Peña, Juan Diego, Malena Alterio, Fernando Tejero, Mads Mikkelsen, Mariví Bilbao, Nuria González, Ramón Barea, Bjarne Henriksen, Mari-Anne Jespersen, Tom Jacobson, Germán Montañer, Jaime Blanch, Máximo Valverde.
+[COLOR teal]· Música:[/COLOR] Nacho Mastretta.
+[COLOR teal]· Producción:[/COLOR] Tomás Cimadevilla.</desc>
+    <category>Cine, Comedia</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4008900.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.5/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220062400 +0100" stop="20261220065500 +0100" channel="BOM Cine">
+    <title>Descubriendo nuestros rincones [COLOR tomato]T1 E21[/COLOR]</title>
+    <sub-title>[COLOR MediumSlateBlue]Documental,Viajes y aventuras[/COLOR] | [COLOR cadetblue]2020[/COLOR] | [COLOR lime]TP[/COLOR]</sub-title>
+    <desc>· Reportajes dedicados a recorrer y explorar distintos rincones turísticos, y el encanto de pueblos maravillosos.
 [COLOR teal]· País:[/COLOR] España
 [COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+    <category>Documental, Viajes y aventuras</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5293153.jpg" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261220065500 +0100" stop="20261220085600 +0100" channel="BOM Cine">
+    <title>I... como ícaro</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Suspense,Drama[/COLOR] | [COLOR cadetblue]1979[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.8/10[/COLOR]</sub-title>
+    <desc>· Un ilustre jefe de Estado es asesinado durante una ceremonia. Al final de una larga investigación, la comisión Heiniger emite su informe: el asesino, un desequilibrado, actuó solo. El fiscal Volney, miembro de la comisión, duda de estas conclusiones.
+[COLOR teal]· País:[/COLOR] Francia
+[COLOR teal]· Dirección:[/COLOR] Henri Verneuil.
+[COLOR teal]· Reparto:[/COLOR] Roland Blanche, Georges Beller, Yves Montand, Joséphine Fresson, Michel Albertini, Roland Amstutz, Roger Planchon, Pierre Vernier, Jacques Denis, Georges Staquet, Michel Etcheverry, Edmond Bernard, Jean-Pierre Bagot.
+[COLOR teal]· Música:[/COLOR] Ennio Morricone.</desc>
+    <category>Cine, Suspense, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4049421.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220085600 +0100" stop="20261220104000 +0100" channel="BOM Cine">
+    <title>El aprendiz de Kung Fu</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia,Acción[/COLOR] | [COLOR cadetblue]1978[/COLOR] | [COLOR lime]TP[/COLOR]</sub-title>
+    <desc>· El joven y torpe Jiang se las arregla para hacer trampas y llegar a lugares y a la fama con los que sólo podía soñar.
+[COLOR teal]· País:[/COLOR] Hong Kong, Taiwán
+[COLOR teal]· Dirección:[/COLOR] Chi-Hwa Chen.
+[COLOR teal]· Reparto:[/COLOR] Jackie Chan, Chung-erh Lung, Dean Shek, James Tien, Ma Wu, Cheng-Lan Chin, Chih-Ping Chiang, Chun-Erh Lung, Chin-Chu Chen, Kang Chin, Kang Ho, Wen-Tai Li, King Kong, Kim Chung-ran, Doris Lung Chun-Erh.
+[COLOR teal]· Música:[/COLOR] Frankie Chan.</desc>
+    <category>Cine, Comedia, Acción</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4200400.jpg" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261220104000 +0100" stop="20261220120200 +0100" channel="BOM Cine">
+    <title>El cazarrecompensas</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Drama[/COLOR] | [COLOR cadetblue]2017[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★5.0/10[/COLOR]</sub-title>
+    <desc>· Para conseguir más fama, el caza-recompensas televisivo Boone intenta capturar a un cabecilla de la droga y destruir su imperio, pero los problemas comienzan cuando se da cuenta de que ha descubierto más de lo que buscaba.
+[COLOR teal]· País:[/COLOR] Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Robert Kirbyson.
+[COLOR teal]· Reparto:[/COLOR] John Hennigan, Osric Chau, Jonathan Lipnicki, Richard Tyson, Jane Park Smith, Spencer Grammer, Kevin Sorbo, Nancy Berggren.</desc>
+    <category>Cine, Acción, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4049330.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220120200 +0100" stop="20261220134900 +0100" channel="BOM Cine">
+    <title>Las aventuras de Errol Flynn</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia,Biográfico[/COLOR] | [COLOR cadetblue]2019[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★5.1/10[/COLOR]</sub-title>
+    <desc>· Biopic sobre Errol Flynn que se centra en sus años en Australia, antes de convertirse en una celebridad internacional.
+[COLOR teal]· País:[/COLOR] Australia, Canadá
+[COLOR teal]· Dirección:[/COLOR] Russell Mulcahy.
+[COLOR teal]· Reparto:[/COLOR] Corey grande, Thomas Cocquerel, William Moseley, David Wenham, Dan Fogler, David Hennessey Hennessey, Callan Mulvey, Costas Mandylor, Clive Standen, Corey Large, Isabel Lucas, Nathalie Kelley.
+[COLOR teal]· Producción:[/COLOR] Corey Large, Marc Furmie, Steve M. Albert, Luke Flynn.</desc>
+    <category>Cine, Comedia, Biográfico</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5011470.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.1/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220134900 +0100" stop="20261220151400 +0100" channel="BOM Cine">
+    <title>Atrapados sin salida</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Policíaco,Suspense,Romance[/COLOR] | [COLOR cadetblue]1986[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
+    <desc>· Para poder vengar la muerte de su compañero tiene que llegar hasta la novia del asesino, pero no contaba con enamorarse de ella.
+[COLOR teal]· País:[/COLOR] Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Richard Pearce.
+[COLOR teal]· Reparto:[/COLOR] Kim Basinger, Richard Gere, George Dzundza, Jeroen Krabbé, Gary Basaraba, William Atherton, Terry Kinney, Ray Sharkey.
+[COLOR teal]· Música:[/COLOR] Alan Silvestri.
+[COLOR teal]· Producción:[/COLOR] D. Constantine Conte, James Carabatsos.</desc>
+    <category>Cine, Policíaco, Suspense, Romance</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4274062.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+	</programme>
+	<programme start="20261220151400 +0100" stop="20261220165800 +0100" channel="BOM Cine">
+    <title>El tesoro perdido de Ugarit</title>
+    <sub-title>[COLOR MediumSlateBlue]Series,Aventuras,Fantasía[/COLOR] | [COLOR cadetblue]2008[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
+    <desc>· Las arriesgadas y sorprendentes aventuras de un joven arqueólogo, Jack Hunter, quien busca un tesoro perdido.
+[COLOR teal]· País:[/COLOR] Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Terry Cunningham.
+[COLOR teal]· Reparto:[/COLOR] Ivan Sergei, Joanne Kelly, Thure Riefenstein, Susan Ward, Mario Naim Bassil, Sean Lawlor.</desc>
+    <category>Series, Aventuras, Fantasía</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4017566.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+	</programme>
+	<programme start="20261220165800 +0100" stop="20261220185600 +0100" channel="BOM Cine">
+    <title>El barrendero</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Comedia[/COLOR] | [COLOR cadetblue]1982[/COLOR] | [COLOR lime]TP[/COLOR] | [COLOR gold]★6.4/10[/COLOR]</sub-title>
+    <desc>· Napoleón, un honesto barrendero público, se convierte en el único testigo del robo de un valioso cuadro, ya que los rateros, al verse perseguidos por la policía, esconden la pintura en un cubo de basura que nuestro héroe debe recoger.
+[COLOR teal]· País:[/COLOR] México
+[COLOR teal]· Dirección:[/COLOR] Miguel M. Delgado.
+[COLOR teal]· Reparto:[/COLOR] Eduardo Alcaraz, Federico González, Luz Elena Silva, Antonio Zubiaga, María Sorté, Úrsula Prats, Luz María Rico, Cantinflas, José Luis Avendaño, Elena Silva.
+[COLOR teal]· Música:[/COLOR] Gustavo César Carrión.
+[COLOR teal]· Producción:[/COLOR] Jacques Gelman.</desc>
+    <category>Cine, Comedia</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6121370.jpg" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220185600 +0100" stop="20261220203300 +0100" channel="BOM Cine">
+    <title>La reina de Montana</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Western[/COLOR] | [COLOR cadetblue]1954[/COLOR] | [COLOR yellow]⑬[/COLOR] | [COLOR gold]★5.6/10[/COLOR]</sub-title>
+    <desc>· Sierra Nevada Jones lucha por su rancho en Montana tras la muerte de su padre, enfrentando a invasores con la ayuda de Farrell, un policía encubierto.
+[COLOR teal]· País:[/COLOR] Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Allan Dwan, Alan Dwan.
+[COLOR teal]· Reparto:[/COLOR] Gene Evans, Anthony Caruso, Barbara Stanwyck, Ronald Reagan, Lance Fuller, Jack Elam, Morris Ankrum, Yvette Duguay.
+[COLOR teal]· Música:[/COLOR] Louis Forbes, Howard Jackson, William Lava.
+[COLOR teal]· Producción:[/COLOR] Benedict Bogeaus.</desc>
+    <category>Cine, Western</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3994225.jpg" />
+		<rating system="ES">
+			<value>13</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261220203300 +0100" stop="20261220220000 +0100" channel="BOM Cine">
+    <title>La fuga</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]2023[/COLOR] | [COLOR orange]⑯[/COLOR]</sub-title>
+    <desc>· Una audaz fuga de la cárcel durante una peligrosa tormenta se ve interrumpida por caimanes hambrientos.
+[COLOR teal]· País:[/COLOR] Suiza
+[COLOR teal]· Dirección:[/COLOR] Brandon Slagle.
+[COLOR teal]· Reparto:[/COLOR] Louis Mandylor, Kristos Andrews, Brian Krause, Tom Sizemore, Noel Gugliemi, Victor DiMattia.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5868703.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+	</programme>
+	<programme start="20261220220000 +0100" stop="20261221001300 +0100" channel="BOM Cine">
+    <title>Giro al infierno</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Suspense,Policíaco,Drama[/COLOR] | [COLOR cadetblue]1997[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★6.7/10[/COLOR]</sub-title>
+    <desc>· Un vagabundo queda atrapado en una pequeña ciudad del Suroeste con una mujer fatal cuando su auto se descompone y acaba enredándose en un complot de asesinato.
+[COLOR teal]· País:[/COLOR] Francia, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Oliver Stone.
+[COLOR teal]· Reparto:[/COLOR] Joaquin Phoenix, Powers Boothe, Billy Bob Thornton, Jon Voight, Jennifer López, Julie Hagerty, Claire Danes, Liv Tyler, Sean Penn, Nick Nolte.
+[COLOR teal]· Música:[/COLOR] Ennio Morricone.
+[COLOR teal]· Producción:[/COLOR] Dan Halsted, Clayton Townsend, John Ridley.</desc>
+    <category>Cine, Suspense, Policíaco, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5940776.jpg" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.7/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261219110000 +0100" stop="20261219150000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+	<programme start="20261221001300 +0100" stop="20261221020000 +0100" channel="BOM Cine">
+    <title>El demonio bajo la piel</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Policíaco,Suspense,Drama[/COLOR] | [COLOR cadetblue]2010[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★6.1/10[/COLOR]</sub-title>
+    <desc>· Un thriller ambientado en un pequeño pueblo del oeste de Texas a mediados de la década de 1950 y protagonizado por Casey Affleck como el ayudante del alguacil cuya mente criminal comienza a salir a la luz.
+[COLOR teal]· País:[/COLOR] Canadá, Reino Unido, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Michael Winterbottom.
+[COLOR teal]· Reparto:[/COLOR] Ned Beatty, Jay Ferguson, Simon Baker, Jessica Alba, Brent Briscoe, Kate Hudson, Elias Koteas, Bill Pullman, Casey Affleck, Tom Bower.
+[COLOR teal]· Música:[/COLOR] Joel Cadbury, Melissa Parmenter.
+[COLOR teal]· Producción:[/COLOR] Andrew Eaton, Chris Hanley, Bradford L. Schlei.</desc>
+    <category>Cine, Policíaco, Suspense, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_4027574.jpg" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.1/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261221020000 +0100" stop="20261221031600 +0100" channel="BOM Cine">
+    <title>American Badger</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Acción,Drama,Suspense[/COLOR] | [COLOR cadetblue]2021[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★3.7/10[/COLOR]</sub-title>
+    <desc>· A un sicario se le encarga matar a una prostituta. Mientras él sigue haciendo sus encargos antes de matarla, surge entre ellos una relación especial.
+[COLOR teal]· País:[/COLOR] Canadá, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Kirk Caouette.
+[COLOR teal]· Reparto:[/COLOR] Andrea Stefancikova, Michael Kopsa, Zak Santiago, Milan Stefancik, Kirk Caouette, Adrian Hough, John Sampson, Tristan Risk, Mark Skip Schilperoort, Mary Jean Dunson.
+[COLOR teal]· Producción:[/COLOR] Kirk Caouette.</desc>
+    <category>Cine, Acción, Drama, Suspense</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5853603.jpg" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
+		<star-rating system="ES">
+			<value>3.7/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261219150000 +0100" stop="20261219190000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+	<programme start="20261221031600 +0100" stop="20261221043900 +0100" channel="BOM Cine">
+    <title>First Light</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Ciencia Ficción,Suspense,Drama[/COLOR] | [COLOR cadetblue]2021[/COLOR] | [COLOR red]⑱[/COLOR] | [COLOR gold]★5.6/10[/COLOR]</sub-title>
+    <desc>· La joven Alex Lainey tiene un encuentro con misteriosas luces que aparecen sobre su pequeño pueblo. Rápidamente desarrolla habilidades sobrenaturales pero extremadamente peligrosas...
+[COLOR teal]· País:[/COLOR] Canadá, Estados Unidos
+[COLOR teal]· Dirección:[/COLOR] Jason Stone.
+[COLOR teal]· Reparto:[/COLOR] Stefanie Scott, Théodore Pellerin, Percy Hynes White, Kate Burton, Janet-Laine Green, Saïd Taghmaoui, Jahmil French, Simon Mora, James Wotherspoon, Eleni Möller-Architektonidou.
+[COLOR teal]· Producción:[/COLOR] Andrew C. Erin, Jason Stone.</desc>
+    <category>Cine, Ciencia Ficción, Suspense, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_6121371.jpg" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261219190000 +0100" stop="20261219230000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+	<programme start="20261221043900 +0100" stop="20261221061200 +0100" channel="BOM Cine">
+    <title>Ave María</title>
+    <sub-title>[COLOR MediumSlateBlue]Cine,Drama[/COLOR] | [COLOR cadetblue]1999[/COLOR] | [COLOR orange]⑯[/COLOR] | [COLOR gold]★7.0/10[/COLOR]</sub-title>
+    <desc>· María, la inteligente y bella hija mestiza de un duque español, es despojada de sus bienes a causa de los celos y las envidias que la rodean.
+[COLOR teal]· País:[/COLOR] España, México
+[COLOR teal]· Dirección:[/COLOR] Eduardo Rossoff.
+[COLOR teal]· Reparto:[/COLOR] Juan Diego Botto, Ana Torrent, Ana Ofelia Murguía, Teresa López Tarín, Demián Bichir, Damián Alcázar, Fernando Torre Laphame, Gabriela Canudas, Carlos Arau Arau, Tere Tarin, Juan Botto.
+[COLOR teal]· Música:[/COLOR] Carles Cases.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_5053033.jpg" />
 		<rating system="ES">
-			<value>18</value>
+			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>7.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261219230000 +0100" stop="20261220030000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261220030000 +0100" stop="20261220070000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261220070000 +0100" stop="20261220110000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261220110000 +0100" stop="20261220150000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261220150000 +0100" stop="20261220190000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261220190000 +0100" stop="20261220230000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261220230000 +0100" stop="20261221030000 +0100" channel="BOM Cine">
-    <title>Información pendiente de actualización</title>
-    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
-    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
-[COLOR teal]· País:[/COLOR] España
-[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
-    <category>Programa, Otros</category>
-    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
-		<rating system="ES">
-			<value>18</value>
-		</rating>
-	</programme>
-	<programme start="20261221030000 +0100" stop="20261221070000 +0100" channel="BOM Cine">
+	<programme start="20261221061200 +0100" stop="20261221070000 +0100" channel="BOM Cine">
     <title>Información pendiente de actualización</title>
     <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
     <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
@@ -908,6 +1028,78 @@
 		</rating>
 	</programme>
 	<programme start="20261223230000 +0100" stop="20261224030000 +0100" channel="BOM Cine">
+    <title>Información pendiente de actualización</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+[COLOR teal]· País:[/COLOR] España
+[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
+    <category>Programa, Otros</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+	</programme>
+	<programme start="20261224030000 +0100" stop="20261224070000 +0100" channel="BOM Cine">
+    <title>Información pendiente de actualización</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+[COLOR teal]· País:[/COLOR] España
+[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
+    <category>Programa, Otros</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+	</programme>
+	<programme start="20261224070000 +0100" stop="20261224110000 +0100" channel="BOM Cine">
+    <title>Información pendiente de actualización</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+[COLOR teal]· País:[/COLOR] España
+[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
+    <category>Programa, Otros</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+	</programme>
+	<programme start="20261224110000 +0100" stop="20261224150000 +0100" channel="BOM Cine">
+    <title>Información pendiente de actualización</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+[COLOR teal]· País:[/COLOR] España
+[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
+    <category>Programa, Otros</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+	</programme>
+	<programme start="20261224150000 +0100" stop="20261224190000 +0100" channel="BOM Cine">
+    <title>Información pendiente de actualización</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+[COLOR teal]· País:[/COLOR] España
+[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
+    <category>Programa, Otros</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+	</programme>
+	<programme start="20261224190000 +0100" stop="20261224230000 +0100" channel="BOM Cine">
+    <title>Información pendiente de actualización</title>
+    <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
+    <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
+[COLOR teal]· País:[/COLOR] España
+[COLOR teal]· Reparto:[/COLOR] Beatriz Carrascosa.</desc>
+    <category>Programa, Otros</category>
+    <icon src="https://orangetv.orange.es/pc/api/rtv/v1/images/epg/VERTICAL/VERTICAL_3997632.jpg" />
+		<rating system="ES">
+			<value>18</value>
+		</rating>
+	</programme>
+	<programme start="20261224230000 +0100" stop="20261225030000 +0100" channel="BOM Cine">
     <title>Información pendiente de actualización</title>
     <sub-title>[COLOR MediumSlateBlue]Programa,Otros[/COLOR] | [COLOR cadetblue]2025[/COLOR] | [COLOR red]⑱[/COLOR]</sub-title>
     <desc>· Información pendiente de actualización. Programación próximamente disponible. Por favor, inténtalo de nuevo más tarde.
